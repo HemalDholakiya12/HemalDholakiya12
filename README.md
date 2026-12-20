@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Hemal Dholakiya</h1>
 <h3 align="center">AI Engineer | LLM Applications, RAG & Computer Vision</h3>
 
+<h3 align="center">🏆 National Winner, Smart India Hackathon 2025 🏆</h3>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=HemalDholakiya12&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
 </p>
@@ -15,22 +17,39 @@ I care most about making AI output reliable, by checking it against the source a
 
 ---
 
-## 🚀 What I've Built
+## ⭐ Featured Project: NeuroSetuAI
 
-**📄 AI Document Verification System** · *In production*
-<br>Checks documents with AI and flags mismatches for review.
+> 🏆 **National Winner, Smart India Hackathon 2025**
 
-**⚙️ Compliance Rules Engine**
-<br>Runs automated checks on engineering data against regulatory requirements, served through FastAPI.
+**An AI dementia screening platform** that combines cognitive assessments and clinical data to analyse dementia risk.
+
+- 🧠 Cognitive assessments with AI risk analysis
+- 🩸 Blood-report analysis
+- 📄 Automatic report generation
+- 💬 Separate LLM chatbots for doctors and patients
+
+**Built with:** Python, FastAPI, Supabase, Machine Learning, Generative AI
+
+---
+
+## 🚀 More Projects
 
 **🛍️ [AnyImage](https://anyimage.in)** · *Under development*
 <br>My own product. Turns simple product photos into listing-ready images for online sellers, checks each result against the original, and writes listing text in English and Hindi.
 
-**🧠 NeuroSetuAI** · *Smart India Hackathon 2025*
-<br>AI dementia screening platform with cognitive assessments, risk analysis, report generation, and chatbots for doctors and patients.
+**⚙️ Compliance Rules Engine**
+<br>Runs automated checks on engineering data against regulatory requirements, served through FastAPI.
 
 **💬 [PDFChat](https://github.com/HemalDholakiya12/PDFChat)**
 <br>Ask questions about any PDF. Uses embeddings, FAISS and an LLM to answer from the document.
+
+---
+
+## 🏅 Achievements
+
+- 🥇 **National Winner**, Smart India Hackathon 2025
+- 🥇 **Winner**, CodeWave Bhavnagar 1.0 Hackathon
+- 📜 [NVIDIA DLI: Deep Learning](https://learn.nvidia.com/certificates?id=ykCaCQ7gTn2QkiNNAnL6OA)
 
 ---
 
