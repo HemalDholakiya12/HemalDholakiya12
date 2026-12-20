@@ -76,7 +76,7 @@ B.E. in Information Technology, Gujarat Technological University
 
 ## 🌐 Connect with Me
 
-I'm always happy to talk about AI projects.
+I'm always happy to talk about AI projects!
 
 <p>
   <a href="https://www.linkedin.com/in/hemal-dholakiya-4393b8259"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="45"></a>
